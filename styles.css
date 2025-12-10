@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  width: 200px;
+  /* set width */
+  height: 150px;
+  /* set height */
+  font-family: Arial, sans-serif;
+}
+
+/* CSS spinner */
+#spinner {
+  display: none;
+  width: 20px;
+  height: 20px;
+  border: 3px solid rgba(0, 0, 0, 0.1);
+  border-top-color: #ffc107;
+  /* yellow to match your btn-warning */
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-left: 10px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Optional: center spinner next to button */
+.spinner-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+}

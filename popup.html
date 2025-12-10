@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" type="text/css" href="bootstrap.css">
+    <link rel="stylesheet" href="styles.css">
+    <script type="text/javascript" src="popup.js"></script>
+    
+</head>
+
+<body>
+    <div class="container pb-4">
+        <h2 class="mx-auto d-block">Lucky 5</h2>
+        <div class="mb-3">
+            <label for="betAmmount" class="form-label">Bet Amount</label>
+            <input type="number" class="form-control" id="betAmmount" value="1">
+        </div>
+        <div class="mb-3">
+            <label for="inputState" class="form-label">Number of Plays</label>
+            <select id="inputState" class="form-select">
+                <option>2</option>
+                <option selected>3</option>
+                <option>4</option>
+            </select>
+        </div>
+        <div class="spinner-container">
+            <button type="button" class="btn btn-warning">BET</button>
+            <div id="spinner"></div>
+        </div>
+    </div>
+</body>
+
+</html>

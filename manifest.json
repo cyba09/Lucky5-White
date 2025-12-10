@@ -1,0 +1,38 @@
+
+{
+  "manifest_version": 3,
+  "name": "SIX",
+  "version": "1.0.0",
+  "description": "Plays Lucky5",
+  "permissions": ["activeTab"],
+  "action": {
+    "default_icon": {
+      "19": "icons/19.png",
+      "38": "icons/38.png"
+    },
+    "default_title": "Six",
+    "default_popup": "popup.html"	
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["contents.js"],
+      "all_frames": true,
+      "run_at": "document_end"
+    }
+  ],
+  
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; style-src 'self'; media-src 'none'; child-src 'none'; connect-src https:; script-src 'self'; img-src 'self' data:; object-src 'none'"
+    
+  }
+}
